@@ -4,6 +4,7 @@
     "0chencc/ctfcracktools",
     "addyosmani/agent-skills",
     "alibaba/open-code-review",
+    "anthropics/skills",
     "apache/airflow",
     "apple/container",
     "avaiga/taipy",
@@ -33,6 +34,7 @@
     "lum1104/understand-anything",
     "masscodeio/masscode",
     "mergisi/awesome-openclaw-agents",
+    "meta/astryx",
     "microsoft/ai-for-beginners",
     "microsoft/markitdown",
     "microsoft/rd-agent",
@@ -51,6 +53,7 @@
     "public-apis/public-apis",
     "pydoit/doit",
     "samuraigpt/llm-wiki-agent",
+    "sherlock-project/sherlock",
     "skyvern-ai/skyvern",
     "sponsors/affaan-m",
     "sponsors/anomalyco",
@@ -349,6 +352,15 @@
         "sponsors/D4Vinci",
         "sponsors/thedotmack",
         "sponsors/milind-soni"
+      ]
+    },
+    {
+      "generated_at": "2026-11-15T01:27:34.581385-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261115_012734.md",
+      "repos": [
+        "meta/astryx",
+        "sherlock-project/sherlock",
+        "anthropics/skills"
       ]
     }
   ]
