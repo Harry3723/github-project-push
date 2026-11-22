@@ -1,4 +1,4 @@
-# GitHub 项目周推 | 2026-11-15 01:27 (CST)
+# GitHub 项目周推 | 2026-11-22 01:41 (CST)
 
 > 光子计算 AI 加速方向 ECE 博士生周度精选
 
@@ -7,23 +7,11 @@
 ---
 ## 本周推荐
 
-### 1. [meta/astryx](https://github.com/meta/astryx)
+### 1. [dream-num/univer](https://github.com/dream-num/univer)
 
-⭐ **13.7k** | **语言**: TypeScript | **最近更新**: 今天
+⭐ **7.2k** | **语言**: TypeScript | **最近更新**: 今天
 
-**简介**: An open source design system that's fully customizable and agent ready
-
-**话题标签**: —
-
-**为什么推荐**: 适合 ECE 博士生日常研究使用
-
----
-
-### 2. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
-
-⭐ **12.4k** | **语言**: Python | **最近更新**: 今天
-
-**简介**: Hunt down social media accounts by username across social networks
+**简介**: Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 
 **话题标签**: —
 
@@ -31,11 +19,23 @@
 
 ---
 
-### 3. [anthropics/skills](https://github.com/anthropics/skills)
+### 2. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
 
-⭐ **6.2k** | **语言**: Python | **最近更新**: 今天
+⭐ **4.4k** | **语言**: TypeScript | **最近更新**: 今天
 
-**简介**: Public repository for Agent Skills
+**简介**: Keep your coding agent up to date with the latest web best practices
+
+**话题标签**: —
+
+**为什么推荐**: 适合 ECE 博士生日常研究使用
+
+---
+
+### 3. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+
+⭐ **3.8k** | **语言**: TypeScript | **最近更新**: 今天
+
+**简介**: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 
 **话题标签**: —
 

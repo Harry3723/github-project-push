@@ -3,6 +3,7 @@
   "sent_ids": [
     "0chencc/ctfcracktools",
     "addyosmani/agent-skills",
+    "ag-ui-protocol/ag-ui",
     "alibaba/open-code-review",
     "anthropics/skills",
     "apache/airflow",
@@ -21,6 +22,8 @@
     "darrenhinde/openagentscontrol",
     "debpalash/voicestudio",
     "deusdata/codebase-memory-mcp",
+    "dream-num/univer",
+    "googlechrome/modern-web-guidance-src",
     "graphify-labs/graphify",
     "harry0703/moneyprinterturbo",
     "heilcheng/awesome-agent-skills",
@@ -361,6 +364,15 @@
         "meta/astryx",
         "sherlock-project/sherlock",
         "anthropics/skills"
+      ]
+    },
+    {
+      "generated_at": "2026-11-22T01:41:17.787778-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261122_014117.md",
+      "repos": [
+        "dream-num/univer",
+        "GoogleChrome/modern-web-guidance-src",
+        "ag-ui-protocol/ag-ui"
       ]
     }
   ]
