@@ -23,6 +23,7 @@
     "debpalash/voicestudio",
     "deusdata/codebase-memory-mcp",
     "dream-num/univer",
+    "google-labs-code/stitch-skills",
     "googlechrome/modern-web-guidance-src",
     "graphify-labs/graphify",
     "harry0703/moneyprinterturbo",
@@ -43,6 +44,7 @@
     "microsoft/rd-agent",
     "morluto/rea",
     "mvanhorn/last30days-skill",
+    "n8n-io/nod",
     "netease-youdao/lobsterai",
     "nousresearch/hermes-agent",
     "nutlope/hallmark",
@@ -69,6 +71,7 @@
     "sponsors/diegosouzapw",
     "sponsors/dietrichgebert",
     "sponsors/duartesantos8",
+    "sponsors/kajisho5",
     "sponsors/mattpocock",
     "sponsors/milind-soni",
     "sponsors/msitarzewski",
@@ -373,6 +376,15 @@
         "dream-num/univer",
         "GoogleChrome/modern-web-guidance-src",
         "ag-ui-protocol/ag-ui"
+      ]
+    },
+    {
+      "generated_at": "2026-11-29T02:14:06.844336-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261129_021406.md",
+      "repos": [
+        "sponsors/kajisho5",
+        "google-labs-code/stitch-skills",
+        "n8n-io/nod"
       ]
     }
   ]
