@@ -1,4 +1,4 @@
-# GitHub 项目周推 | 2026-11-29 02:14 (CST)
+# GitHub 项目周推 | 2026-12-06 02:28 (CST)
 
 > 光子计算 AI 加速方向 ECE 博士生周度精选
 
@@ -7,23 +7,11 @@
 ---
 ## 本周推荐
 
-### 1. [sponsors/kajisho5](https://github.com/sponsors/kajisho5)
+### 1. [sponsors/elementalsouls](https://github.com/sponsors/elementalsouls)
 
-⭐ **3.1k** | **语言**: Python | **最近更新**: 今天
+⭐ **8.2k** | **语言**: Python | **最近更新**: 今天
 
-**简介**: Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-
-**话题标签**: —
-
-**为什么推荐**: 适合 ECE 博士生日常研究使用
-
----
-
-### 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-
-⭐ **2.6k** | **语言**: TypeScript | **最近更新**: 今天
-
-**简介**: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+**简介**: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 **话题标签**: —
 
@@ -31,11 +19,23 @@
 
 ---
 
-### 3. [n8n-io/nod](https://github.com/n8n-io/nod)
+### 2. [sponsors/VoltAgent](https://github.com/sponsors/VoltAgent)
 
-⭐ **1.7k** | **语言**: TypeScript | **最近更新**: 今天
+⭐ **4.6k** | **语言**: 多语言 | **最近更新**: 今天
 
-**简介**: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+**简介**: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+
+**话题标签**: —
+
+**为什么推荐**: 适合 ECE 博士生日常研究使用
+
+---
+
+### 3. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+
+⭐ **4.5k** | **语言**: Python | **最近更新**: 今天
+
+**简介**: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
 
 **话题标签**: —
 

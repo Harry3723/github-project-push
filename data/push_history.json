@@ -71,6 +71,7 @@
     "sponsors/diegosouzapw",
     "sponsors/dietrichgebert",
     "sponsors/duartesantos8",
+    "sponsors/elementalsouls",
     "sponsors/kajisho5",
     "sponsors/mattpocock",
     "sponsors/milind-soni",
@@ -80,6 +81,7 @@
     "sponsors/rohitg00",
     "sponsors/semantica-agi",
     "sponsors/thedotmack",
+    "sponsors/voltagent",
     "sponsors/zackriya-solutions",
     "stablyai/orca",
     "stackstorm/st2",
@@ -96,6 +98,7 @@
     "xbtlin/ai-berkshire",
     "yujunzhixue/dsh-purge",
     "zhaoxuya520/reverse-skill",
+    "zhouxiaoka/autoclip",
     "zhulinsen/daily_stock_analysis"
   ],
   "runs": [
@@ -385,6 +388,15 @@
         "sponsors/kajisho5",
         "google-labs-code/stitch-skills",
         "n8n-io/nod"
+      ]
+    },
+    {
+      "generated_at": "2026-12-06T02:28:44.239238-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261206_022844.md",
+      "repos": [
+        "sponsors/elementalsouls",
+        "sponsors/VoltAgent",
+        "zhouxiaoka/autoclip"
       ]
     }
   ]
