@@ -1,4 +1,4 @@
-# GitHub 项目周推 | 2026-12-06 02:28 (CST)
+# GitHub 项目周推 | 2026-12-13 08:03 (CST)
 
 > 光子计算 AI 加速方向 ECE 博士生周度精选
 
@@ -7,11 +7,23 @@
 ---
 ## 本周推荐
 
-### 1. [sponsors/elementalsouls](https://github.com/sponsors/elementalsouls)
+### 1. [droidrun/mobilerun](https://github.com/droidrun/mobilerun)
 
-⭐ **8.2k** | **语言**: Python | **最近更新**: 今天
+⭐ **10.3k** | **语言**: Python | **最近更新**: 今天
 
-**简介**: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+**简介**: Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖
+
+**话题标签**: `ai-agent`, `ai-agents`, `android`, `android-automation`, `benchmarking`
+
+**为什么推荐**: 适合 ECE 博士生日常研究使用
+
+---
+
+### 2. [sponsors/Niko1221](https://github.com/sponsors/Niko1221)
+
+⭐ **9.8k** | **语言**: C++ | **最近更新**: 今天
+
+**简介**: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 
 **话题标签**: —
 
@@ -19,23 +31,11 @@
 
 ---
 
-### 2. [sponsors/VoltAgent](https://github.com/sponsors/VoltAgent)
+### 3. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
-⭐ **4.6k** | **语言**: 多语言 | **最近更新**: 今天
+⭐ **8.3k** | **语言**: Rust | **最近更新**: 今天
 
-**简介**: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-
-**话题标签**: —
-
-**为什么推荐**: 适合 ECE 博士生日常研究使用
-
----
-
-### 3. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
-
-⭐ **4.5k** | **语言**: Python | **最近更新**: 今天
-
-**简介**: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+**简介**: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 **话题标签**: —
 

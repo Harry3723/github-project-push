@@ -23,6 +23,7 @@
     "debpalash/voicestudio",
     "deusdata/codebase-memory-mcp",
     "dream-num/univer",
+    "droidrun/mobilerun",
     "google-labs-code/stitch-skills",
     "googlechrome/modern-web-guidance-src",
     "graphify-labs/graphify",
@@ -36,6 +37,7 @@
     "kunagent/kun",
     "langgenius/dify",
     "lum1104/understand-anything",
+    "magnitudedev/magnitude",
     "masscodeio/masscode",
     "mergisi/awesome-openclaw-agents",
     "meta/astryx",
@@ -76,6 +78,7 @@
     "sponsors/mattpocock",
     "sponsors/milind-soni",
     "sponsors/msitarzewski",
+    "sponsors/niko1221",
     "sponsors/obra",
     "sponsors/opencut-app",
     "sponsors/rohitg00",
@@ -397,6 +400,15 @@
         "sponsors/elementalsouls",
         "sponsors/VoltAgent",
         "zhouxiaoka/autoclip"
+      ]
+    },
+    {
+      "generated_at": "2026-12-13T08:03:33.297378-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261213_080333.md",
+      "repos": [
+        "droidrun/mobilerun",
+        "sponsors/Niko1221",
+        "magnitudedev/magnitude"
       ]
     }
   ]
