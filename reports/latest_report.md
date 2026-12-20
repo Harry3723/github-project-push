@@ -1,4 +1,4 @@
-# GitHub 项目周推 | 2026-12-13 08:03 (CST)
+# GitHub 项目周推 | 2026-12-19 23:50 (CST)
 
 > 光子计算 AI 加速方向 ECE 博士生周度精选
 
@@ -7,23 +7,11 @@
 ---
 ## 本周推荐
 
-### 1. [droidrun/mobilerun](https://github.com/droidrun/mobilerun)
+### 1. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
-⭐ **10.3k** | **语言**: Python | **最近更新**: 今天
+⭐ **11.6k** | **语言**: Rust | **最近更新**: 今天
 
-**简介**: Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖
-
-**话题标签**: `ai-agent`, `ai-agents`, `android`, `android-automation`, `benchmarking`
-
-**为什么推荐**: 适合 ECE 博士生日常研究使用
-
----
-
-### 2. [sponsors/Niko1221](https://github.com/sponsors/Niko1221)
-
-⭐ **9.8k** | **语言**: C++ | **最近更新**: 今天
-
-**简介**: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+**简介**: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
 
 **话题标签**: —
 
@@ -31,11 +19,23 @@
 
 ---
 
-### 3. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+### 2. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
-⭐ **8.3k** | **语言**: Rust | **最近更新**: 今天
+⭐ **11.4k** | **语言**: TypeScript | **最近更新**: 今天
 
-**简介**: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+**简介**: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+
+**话题标签**: —
+
+**为什么推荐**: 适合 ECE 博士生日常研究使用
+
+---
+
+### 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+⭐ **9.2k** | **语言**: Python | **最近更新**: 今天
+
+**简介**: Autonomous Hacking Agent for Red Team
 
 **话题标签**: —
 

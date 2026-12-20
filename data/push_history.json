@@ -11,6 +11,7 @@
     "avaiga/taipy",
     "ayghri/i-have-adhd",
     "bilawalsidhu/gods-eye-view",
+    "bittersecurity/decepticon",
     "blackholll/loonflow",
     "block/buzz",
     "bojieli/ai-agent-book",
@@ -59,6 +60,7 @@
     "primeintellect-ai/prime-agent",
     "public-apis/public-apis",
     "pydoit/doit",
+    "ray-lea/argus",
     "samuraigpt/llm-wiki-agent",
     "sherlock-project/sherlock",
     "skyvern-ai/skyvern",
@@ -95,6 +97,7 @@
     "thu-maic/openmaic",
     "tinyhumansai/openhuman",
     "tt-a1i/archify",
+    "twobirdsfly/hentai-park",
     "usestrix/strix",
     "vectorize-io/hindsight",
     "volcengine/openviking",
@@ -409,6 +412,15 @@
         "droidrun/mobilerun",
         "sponsors/Niko1221",
         "magnitudedev/magnitude"
+      ]
+    },
+    {
+      "generated_at": "2026-12-19T23:50:30.405798-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261219_235030.md",
+      "repos": [
+        "Ray-lea/Argus",
+        "twobirdsfly/Hentai-Park",
+        "BitterSecurity/Decepticon"
       ]
     }
   ]
