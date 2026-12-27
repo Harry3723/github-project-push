@@ -26,6 +26,7 @@
     "dream-num/univer",
     "droidrun/mobilerun",
     "google-labs-code/stitch-skills",
+    "google/gnm",
     "googlechrome/modern-web-guidance-src",
     "graphify-labs/graphify",
     "harry0703/moneyprinterturbo",
@@ -33,6 +34,7 @@
     "heygen-com/hyperframes",
     "hkuds/nanobot",
     "iofficeai/officecli",
+    "kalil0321/reverse-api-engineer",
     "khoj-ai/khoj",
     "koala73/worldmonitor",
     "kunagent/kun",
@@ -77,6 +79,7 @@
     "sponsors/duartesantos8",
     "sponsors/elementalsouls",
     "sponsors/kajisho5",
+    "sponsors/leonxlnx",
     "sponsors/mattpocock",
     "sponsors/milind-soni",
     "sponsors/msitarzewski",
@@ -421,6 +424,15 @@
         "Ray-lea/Argus",
         "twobirdsfly/Hentai-Park",
         "BitterSecurity/Decepticon"
+      ]
+    },
+    {
+      "generated_at": "2026-12-27T00:47:47.145005-06:00",
+      "report_path": "/home/runner/work/github-project-push/github-project-push/reports/github_project_report_20261227_004747.md",
+      "repos": [
+        "sponsors/Leonxlnx",
+        "google/GNM",
+        "kalil0321/reverse-api-engineer"
       ]
     }
   ]
